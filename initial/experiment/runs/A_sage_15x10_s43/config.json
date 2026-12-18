@@ -1,0 +1,21 @@
+{
+  "row": {
+    "run_id": "A_sage_15x10_s43",
+    "phase": "sampling",
+    "required": "0",
+    "source": "A",
+    "adapt_target": "",
+    "eval_targets": "C",
+    "model": "sage",
+    "seed": "43",
+    "mode": "sampled",
+    "fanout": "15:10",
+    "lambda_mmd": "0",
+    "grl": "0",
+    "paired_baseline_id": ""
+  },
+  "started_at": "2026-12-15T08:23:34.177510+00:00",
+  "replay": false,
+  "freeze_sha256": "cdf5737ed2f82211a653f78e01e1524f45a64fac2a2657af9a03086896d68568",
+  "source_labels_sha256": "8a42fc56604030d185c1793e29e250d71f922495094d504b6d70eaa4ad192d99"
+}

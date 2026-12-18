@@ -1,0 +1,29 @@
+{
+  "run_id": "AC_a2gnn_no_mmd_s42",
+  "source": "A",
+  "target": "C",
+  "seed": 42,
+  "model": "a2gnn_no_mmd",
+  "gamma": 0.0,
+  "status": "ok",
+  "started_at": "2026-12-15T08:42:48.452213+00:00",
+  "best_epoch": 513,
+  "epochs_run": 563,
+  "steps": 563,
+  "train_s": 2.6526683922857046,
+  "propagation_s": 0.042435442097485065,
+  "peak_alloc_mib": 246.90576171875,
+  "best_source_val": 0.3855817914009094,
+  "initial_backbone_sha256": "232419069882f95647fb7fc7bc32772d86e70bc7c4aca6bd3260da3b1fd4270a",
+  "source_labels_sha256": "8a42fc56604030d185c1793e29e250d71f922495094d504b6d70eaa4ad192d99",
+  "split_train_global_ids_sha256": "2fa240d3277994776b4db5d6d3a9a827338692039b58f3c4922ad694379b0392",
+  "split_valid_global_ids_sha256": "c043a0793d9749bcc77a3ec14c49f77beb39153dfa3e4ed0879a9b9503566967",
+  "best_checkpoint_sha256": "716e620887c3938966df3ac26c67c6403890e860bb25ada648c103d69d04d0db",
+  "predictions_sha256": {
+    "C": "8ec9185236f9cb07abd12429e352ab054f0b887343a866b2c89561de93862e44"
+  },
+  "target_labels_loaded": false,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.8.0+cu128",
+  "finished_at": "2026-12-15T08:42:51.370964+00:00"
+}

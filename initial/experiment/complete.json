@@ -1,0 +1,13 @@
+{
+  "trained": 54,
+  "target_scores": 63,
+  "pairs": 30,
+  "replays": 2,
+  "scores_sha256": "599c22818dc5e2c5c7bb18d389b190048f59179ab0955d5b377308744b7c1dcf",
+  "summary_sha256": "85da78e06787165dc9a62d977b498e794bffc9b96d454bf5f0343fb6d8915589",
+  "primary_comparison": {
+    "delta_pp_mean": -0.47874257382309326,
+    "delta_pp_sd": 0.17910688829702226,
+    "n_negative": 3.0
+  }
+}

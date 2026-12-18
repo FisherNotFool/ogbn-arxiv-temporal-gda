@@ -1,0 +1,21 @@
+{
+  "row": {
+    "run_id": "BC_sage_mmd_full_s42",
+    "phase": "main",
+    "required": "1",
+    "source": "B",
+    "adapt_target": "C",
+    "eval_targets": "C",
+    "model": "sage_mmd",
+    "seed": "42",
+    "mode": "full",
+    "fanout": "",
+    "lambda_mmd": "1",
+    "grl": "0",
+    "paired_baseline_id": "B_sage_full_s42"
+  },
+  "started_at": "2026-12-15T08:28:39.018206+00:00",
+  "replay": false,
+  "freeze_sha256": "cdf5737ed2f82211a653f78e01e1524f45a64fac2a2657af9a03086896d68568",
+  "source_labels_sha256": "aae83092451f68ea06636e9e2308db2ad866d5bed3b8efba671b1449ac380ecf"
+}

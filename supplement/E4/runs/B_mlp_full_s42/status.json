@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "row": {
+    "run_id": "B_mlp_full_s42",
+    "phase": "main",
+    "required": "1",
+    "source": "B",
+    "adapt_target": "",
+    "eval_targets": "C",
+    "model": "mlp",
+    "seed": "42",
+    "mode": "full",
+    "fanout": "",
+    "lambda_mmd": "0",
+    "grl": "0",
+    "paired_baseline_id": ""
+  },
+  "started_at": "2026-12-15T08:41:11.999558+00:00",
+  "replay": false,
+  "freeze_sha256": "a30198f01cc46f70af06c0fb9862ea67c7e45a3853db1315c115f7f59093306c",
+  "source_labels_sha256": "aae83092451f68ea06636e9e2308db2ad866d5bed3b8efba671b1449ac380ecf",
+  "best_epoch": 712,
+  "epochs_run": 762,
+  "steps": 762,
+  "train_s": 2.515103043988347,
+  "peak_alloc_mib": 114.287109375,
+  "source_nodes_per_s": 9161197.61179326,
+  "n_source_train": 30238,
+  "n_source_val": 7543,
+  "initial_backbone_sha256": "a0ea4e7ef5b78753069e695483d1520d253dbe49b635642f9a912be5aa9f9238",
+  "best_checkpoint_sha256": "7522c2552d9c539dda08d7b0801bd6a6b476c729fc46785b7af537feede8f378",
+  "split_train_global_ids_sha256": "30c746fa8d86507a96a0849c26c36f4d2ffc5078d54a1e3a27da6fe3ce9c8374",
+  "split_valid_global_ids_sha256": "a6b705bc21c8c71e9d21606a134de559d1d5d2736a6370c7198836966ec80640",
+  "median_epoch_s": 0.003016164992004633,
+  "memory_includes_graph_and_model": true,
+  "deterministic_algorithms": false,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.2.6",
+  "python": "3.10.20",
+  "timings": {
+    "C": {
+      "n_target": 78402,
+      "infer_ms": 0.8446667343378067
+    }
+  },
+  "smoke": false,
+  "source_only_label_path": "prepared/source_labels/B.npz",
+  "predictions_sha256": {
+    "C": "33e798ccdeb47a6950704b2f8b4b69b5fb595d1e21875ffb73d8df2c8ae2dbaa"
+  },
+  "finished_at": "2026-12-15T08:41:14.672560+00:00"
+}

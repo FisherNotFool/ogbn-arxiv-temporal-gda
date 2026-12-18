@@ -1,0 +1,23 @@
+{
+  "e4_runs": 42,
+  "e4_predictions": 51,
+  "e6_runs": 18,
+  "e6_predictions": 18,
+  "paired_scores": 66,
+  "evaluation_csv_hashes": {
+    "budget_delta.csv": "f60439d8080ff813c924ed96f14f7ff23817d867818058a04e190ed66f84f460",
+    "paired.csv": "ed5067abf1766ac92a42bcd6a2e2f69e0bde2b0af34e12343671c0a9f79f871a",
+    "budget_scores.csv": "e40d3d0c09cfd6f49a9984c94383123066bb57fc48a8580c2da9d7f82c322d3f",
+    "paired_summary.csv": "8ad32c2eed20247b9fbb4a1c3eb607b91f1f4e8173a8712023a55ee389607c2d",
+    "e6_summary.csv": "8bdafe98e5a7a4b59a833895d0be3b3b1942a13be384d1107063c96275860c3e",
+    "convergence.csv": "015113f9018976bb7516420421247fb96038ad16b45de1d8f080abf08d4252f5",
+    "traces.csv": "2856c199904cfb326f154af90a559abc03f9009169995762763fe6b5e9fe2595",
+    "frequency_summary.csv": "73c1bd177cd2a2b495757f3230da612d8e025a25e9dbf5bd1e7f668b682db810",
+    "degrees_summary.csv": "70f2875390b1907779858ea7d42699537870a4b4470a32b33b6eb771c41aceb8",
+    "classes.csv": "bc9d8a63f426ffc332b922f052f091e35e279862b327da36d42f90da4938437b",
+    "degrees.csv": "0c49a16030c876dddf9544fa7708e213061c99a565a3416b0c40a8a64ea420e3",
+    "frequency.csv": "2b7f55766e5127be993817a8b8c974db0db199ad41b089ff2d016ac67cdc8239",
+    "scores.csv": "f784780143b7ecd68d0cdb0e37b0f1538278b5c5eb371b7c91054c33667d8f61",
+    "score_summary.csv": "bc6a1a95f0c75cb04c99dc77a259caa85d3cda05aca0e8a8c1dff4f6f399f0ea"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "original_freeze": "cdf5737ed2f82211a653f78e01e1524f45a64fac2a2657af9a03086896d68568",
+  "addon_protocol_sha256": "0983329bcfef36f8214df85d18095329f43ae5320b0e3ae94426b4f2f5585407",
+  "e6_runner_sha256": "2cc58736ba95fda9b7edf8530da5d4a7884f6933dd60d3d14f7ca9506d559d27",
+  "method": {
+    "name": "A2GNN-MMD-adapted",
+    "source_propagations": 0,
+    "target_propagations": 30,
+    "classifier_propagations": 1,
+    "feature_layers": 1,
+    "gamma": 5.0,
+    "sample_per_domain": 1024,
+    "mmd_kernel": "sum_of_five_adaptive_bandwidth_rbf_kernels",
+    "model_selection": "source_validation_macro_f1_only",
+    "with_paired_alignment_off": true,
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "training": {
+    "input_dim": 128,
+    "hidden_dim": 128,
+    "num_classes": 40,
+    "dropout": 0.5,
+    "optimizer": "Adam",
+    "lr": 0.005,
+    "weight_decay": 0.0005,
+    "max_epochs": 800,
+    "patience": 50,
+    "checkpoint": "highest_source_val_macro_f1_40_earliest_tie",
+    "precision": "fp32",
+    "class_weights": false
+  },
+  "task_count": 3,
+  "run_count": 18
+}

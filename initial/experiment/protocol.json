@@ -1,0 +1,180 @@
+{
+  "protocol": "arxiv-ugda-v1",
+  "status": "plan_only",
+  "dataset": {
+    "name": "ogbn-arxiv",
+    "reference_raw_nodes": 169343,
+    "reference_raw_directed_edges": 1166243,
+    "features": 128,
+    "classes": 40,
+    "year_domains": {
+      "A": {
+        "max_inclusive": 2015
+      },
+      "B": {
+        "min_inclusive": 2016,
+        "max_inclusive": 2017
+      },
+      "C": {
+        "min_inclusive": 2018
+      }
+    },
+    "tasks": [
+      "A-B",
+      "A-C",
+      "B-C"
+    ],
+    "induced_subgraphs": true,
+    "remove_self_loops": true,
+    "undirected": true,
+    "coalesce": true,
+    "keep_isolates": true,
+    "feature_transform": "identity",
+    "split_seed": 2026,
+    "source_validation_fraction": 0.2
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": {
+    "mlp": "MLP",
+    "gcn": "GCN",
+    "sage": "GraphSAGE-mean",
+    "sage_mmd": "GraphSAGE-mean + MMD",
+    "sage_dann": "GraphSAGE-mean + DANN"
+  },
+  "training": {
+    "input_dim": 128,
+    "hidden_dim": 128,
+    "num_classes": 40,
+    "dropout": 0.5,
+    "optimizer": "Adam",
+    "lr": 0.005,
+    "weight_decay": 0.0005,
+    "max_epochs": 150,
+    "patience": 20,
+    "checkpoint": "highest_source_val_macro_f1_40_earliest_tie",
+    "precision": "fp32",
+    "class_weights": false
+  },
+  "alignment": {
+    "layer": "first_relu_before_dropout",
+    "nodes_per_domain_max": 1024,
+    "source_pool": "source_train",
+    "target_pool": "all_target",
+    "mmd": {
+      "lambda": 1,
+      "sigma": [
+        0.5,
+        1,
+        2
+      ],
+      "kernel": "mean_rbf_on_l2_normalized_rows",
+      "estimator": "biased"
+    },
+    "dann": {
+      "grl": 0.1,
+      "domain_bce_weight": 1,
+      "head": [
+        128,
+        64,
+        1
+      ],
+      "activation": "relu"
+    }
+  },
+  "sensitivity": {
+    "task": "A-C",
+    "model": "sage_mmd",
+    "lambda_extra": [
+      0.1,
+      10
+    ],
+    "reuse": [
+      "sage",
+      "sage_mmd"
+    ]
+  },
+  "optional_sampling": {
+    "task": "A-C",
+    "models": [
+      "sage",
+      "sage_mmd"
+    ],
+    "fanouts": [
+      [
+        5,
+        5
+      ],
+      [
+        15,
+        10
+      ]
+    ],
+    "batch_size": 1024,
+    "replace": false,
+    "eval": "all_neighbors"
+  },
+  "metrics": {
+    "primary": "macro_f1_40",
+    "labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "zero_division": 0,
+    "secondary": [
+      "accuracy",
+      "macro_f1_supported"
+    ],
+    "aggregate": "mean_and_sample_sd",
+    "delta_unit": "percentage_points"
+  },
+  "counts": {
+    "main_train": 36,
+    "main_eval": 45,
+    "sensitivity_extra_train": 6,
+    "sensitivity_extra_eval": 6,
+    "optional_train": 12,
+    "optional_eval": 12
+  }
+}

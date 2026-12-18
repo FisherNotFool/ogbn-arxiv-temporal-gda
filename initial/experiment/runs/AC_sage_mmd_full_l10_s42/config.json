@@ -1,0 +1,21 @@
+{
+  "row": {
+    "run_id": "AC_sage_mmd_full_l10_s42",
+    "phase": "sensitivity",
+    "required": "1",
+    "source": "A",
+    "adapt_target": "C",
+    "eval_targets": "C",
+    "model": "sage_mmd",
+    "seed": "42",
+    "mode": "full",
+    "fanout": "",
+    "lambda_mmd": "10",
+    "grl": "0",
+    "paired_baseline_id": "A_sage_full_s42"
+  },
+  "started_at": "2026-12-15T08:19:41.915632+00:00",
+  "replay": false,
+  "freeze_sha256": "cdf5737ed2f82211a653f78e01e1524f45a64fac2a2657af9a03086896d68568",
+  "source_labels_sha256": "8a42fc56604030d185c1793e29e250d71f922495094d504b6d70eaa4ad192d99"
+}

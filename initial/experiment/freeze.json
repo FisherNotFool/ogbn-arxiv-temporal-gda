@@ -1,0 +1,24 @@
+{
+  "hashes": {
+    "protocol.json": "da1e6c7fb1a5b82f45c542b25f188558e0f70119ccd41a8524def6d77c079599",
+    "runs.csv": "c0938ee04d07b41d0ef6834251e1ccb5a6cc75d61939ec9db071934fd0a75209",
+    "audit.py": "a7c1ac4a1084f164a9f0da36c70b51354ec949cdaa4ebc6468f35a059983be92",
+    "train.py": "a89f3af19ca5671244aedee5128247710ac48bc76924eef3db6ce5478888264d",
+    "sampling.py": "6eedbe962c6e1ddc9b43fce222f25dd98a603cd4abfa0138889a52c77811a7fe",
+    "formal.py": "f09adac044dfb0bd9158b571cd504fd9a95283dd4204a787af9af7f9a4c8dc1c",
+    "score.py": "b121d0984b4a2360fa91b209461a373161c056526fc5ca4ae09c2301ee93503c",
+    "test_e0.py": "55606122377aa195d4cfccf8400eba63a50b708891fb541c9de30a592cbedcde",
+    "test_formal.py": "88ac598a2376c639bf1a676b5fb5818490fef5205487c93f2c5e4f8c3d1e1294",
+    "server_e0.sh": "b03f7ac11778f4204639f65fce64b1bbb6f072462a75a28c8a428e47d3590e50",
+    "server_all.sh": "8c7214de4e16c9744a309cfa570757a26d6c17d7785c404c0829b42a2f7c1951",
+    "download_ranges.py": "8c688f3d562066b6d9e879476dd1efe9ed7479dc092120ba6c8e1efacc26aa19",
+    "prepared/audit/checks.json": "4fc35af1e9f0bf62d08a25e7e976e5eb780817547818ebc6e8a97c6fc38c8d58",
+    "prepared/graphs/A.npz": "23963b79d008fe4bc1f3d1bdada9d7947b82424a0b3f2f1101e7977fd9af689a",
+    "prepared/graphs/B.npz": "ef0f12ef481df0fce76126e9671e365709b33000b719aa1f34bfe2aaf63e881f",
+    "prepared/graphs/C.npz": "0e6f43fd0e62b0540f3bc1714344c05e5c07ff7d3e5354e7686adf24a40f9c6e"
+  },
+  "frozen_at": "2026-12-15T08:18:50.097240+00:00",
+  "includes_sampling": true,
+  "formal_runs": 54,
+  "expected_target_scores": 63
+}

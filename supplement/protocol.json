@@ -1,0 +1,23 @@
+{
+  "scope": ["E4", "E5", "E6", "E7", "E8"],
+  "first_experiment_frozen": true,
+  "status": "fixed_followup_after_viewing_initial_target_scores",
+  "training_overrides": {"max_epochs": 800, "patience": 50},
+  "e4_full_runs": 42,
+  "e6": {
+    "name": "A2GNN-MMD-adapted",
+    "source_propagations": 0,
+    "target_propagations": 30,
+    "classifier_propagations": 1,
+    "feature_layers": 1,
+    "gamma": 5.0,
+    "sample_per_domain": 1024,
+    "mmd_kernel": "sum_of_five_adaptive_bandwidth_rbf_kernels",
+    "model_selection": "source_validation_macro_f1_only",
+    "with_paired_alignment_off": true,
+    "seeds": [42, 43, 44]
+  },
+  "e7_target_degree_bins": [0, 1, 2, 4, 8, 16, 32],
+  "e8_source_train_count_bins": [0, 100, 500, 2000],
+  "e8_target_count_bins": [0, 100, 500, 2000]
+}

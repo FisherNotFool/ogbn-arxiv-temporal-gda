@@ -1,0 +1,15 @@
+{
+  "source_url": "https://snap.stanford.edu/ogb/data/nodeproppred/arxiv.zip",
+  "archive_sha256": "49f85c801589ecdcc52cfaca99693aaea7b8af16a9ac3f41dd85a5f3193fe276",
+  "protocol_sha256": "da1e6c7fb1a5b82f45c542b25f188558e0f70119ccd41a8524def6d77c079599",
+  "raw_nodes": 169343,
+  "raw_edges": 1166243,
+  "label_file_opened": false,
+  "high_isolation": [],
+  "graph_sha256": {
+    "A": "23963b79d008fe4bc1f3d1bdada9d7947b82424a0b3f2f1101e7977fd9af689a",
+    "B": "ef0f12ef481df0fce76126e9671e365709b33000b719aa1f34bfe2aaf63e881f",
+    "C": "0e6f43fd0e62b0540f3bc1714344c05e5c07ff7d3e5354e7686adf24a40f9c6e"
+  },
+  "audit_seconds": 6.036
+}

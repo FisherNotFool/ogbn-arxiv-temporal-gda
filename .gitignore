@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+.env
+.venv/
+data/
+prepared/
+work/
+work.????????/
+*.zip
+*.tar.gz
+*.docx
+.DS_Store

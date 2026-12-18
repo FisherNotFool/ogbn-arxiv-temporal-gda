@@ -1,0 +1,20 @@
+[
+  {
+    "run_id": "A_sage_full_s42",
+    "same_initialization": true,
+    "same_split": true,
+    "same_pred": false,
+    "max_loss_abs_diff": 0.00035536289215065686,
+    "original_macro_f1": 0.31196835662781125,
+    "replay_macro_f1": 0.3125816113848807
+  },
+  {
+    "run_id": "AC_sage_mmd_full_s42",
+    "same_initialization": true,
+    "same_split": true,
+    "same_pred": false,
+    "max_loss_abs_diff": 0.0020880699157714844,
+    "original_macro_f1": 0.3072819515648269,
+    "replay_macro_f1": 0.30923896570724557
+  }
+]
